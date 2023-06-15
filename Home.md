@@ -25,7 +25,12 @@ AIGCxAwesome 中国AIGC产业联盟资源大全
 - 修改好后, 创建 [Pull Request](https://github.com/AIGCx/Awesome/pull/2) 并提交
 - 志愿管理员将尽力及时审核,通过,合并,自动发布在首页
 
-详细参考官方文档: [拉取请求 - GitHub 文档](https://docs.github.com/zh/pull-requests)
+
+## 参考:
+
+- 官方文档: [拉取请求 - GitHub 文档](https://docs.github.com/zh/pull-requests)
+- [awesome · GitHub Topics](https://awesome.re/)
+- ...
 
 
 
